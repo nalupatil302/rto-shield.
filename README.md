@@ -46,4 +46,4 @@ Python, Streamlit, Pandas, pytest
 - Sample data is fake.
 
 ## Live application
-PASTE_YOUR_LIVE_LINK_HERE
+https://ntevtzsv5dtc2kqyymxs88.streamlit.app/
