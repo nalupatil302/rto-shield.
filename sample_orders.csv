@@ -1,0 +1,6 @@
+order_id,name,phone,address,pincode,amount,payment,past_returns
+101,Test A,0000000001,"Flat 4, Sample Society, Main Road, Pune",411001,799,COD,0
+102,Test B,00000,Near temple,4110,1999,COD,1
+103,Test C,0000000003,"12 Demo Nagar, College Road, Nashik",422005,2499,COD,0
+104,Test D,0000000004,Bus stand,431001,999,COD,0
+105,Test E,0000000005,"7 Example Colony, Station Road, Nagpur",440001,1299,Prepaid,0
